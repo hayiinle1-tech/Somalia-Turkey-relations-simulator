@@ -1,26 +1,34 @@
 [
  {
+  "date": "2026-12-18",
+  "domain": "security",
+  "impact": -1,
+  "title": "Türkiye denies claims its fighter jets carried out airstrikes in Somalia’s Baidoa",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2ZMTDBuaEpNdEVUaWVBRGpwMGoycUMzbERHUzNWMzJrLU9kVm0xSXZ4TWZ4RndsZWVvemFCcmFOa0Jrekp1b1FfdDh4cVJOQUZPVXBJZzhRNnFRYkRaaDdkTWxKNWNhLUtJb1czcXZUTlF2c1ZtYzkwVmRRNnUtOXJ3MDBFNVJKR3hIXzRYLW1DMzJqbVoyQ1RrQ2tsdlJMLXR5Mm9MN2Z2NnBrOTQ5ZkRDRUl1WnZTOHFCT25kQkJ3QTJYVVFMMEt3?oc=5",
+  "source": "Hiiraan Online"
+ },
+ {
+  "date": "2026-12-18",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Dowladda Soomaaliya oo beenisay in diyaaradaha dagaalka Turkiga ay duqeeyeen Suuqa weyn ee Baydhabo",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XNmYwRWpsZEw4N1E4VndtTlhjeTdFN1V1OG4yei1hR0xqUzBEUUdpM0RfaV9FRUtHb3JJVUtxYWpmbFk1Z2dCM01qc0ZqTnBHR1FvdDVHMV9lcHJuUWUtT2ZxSjMxM3JIUzdVQ0dVZ0REd0U?oc=5",
+  "source": "Hiiraan Online"
+ },
+ {
+  "date": "2026-12-17",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Türkiye approves Somalia’s first ever state-owned embassy building in Ankara",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU01xaEdKSUIzclkxaUtFdFU0NVZzVDlMaHl5NzZsbFZRRERHeEVCVl9NZ0FtUTVyeWtHd0thVWZ5WnFjaFZtam9QakJUN0w3a3pPRXZnWTZzNE95a1FMbVVFeUItOENMZzA1XzhaWnZYQ2k1VHJyNlJsTUhpb05hMHVxQ011Q0pIZ24wMjREbENtblV3anZNSXQyZGFoa3UwSkExTzE5Zk5rVXNldGpvM3JVT2ZXblFkVXpCSGYwemRRZw?oc=5",
+  "source": "Hiiraan Online"
+ },
+ {
   "date": "2026-12-17",
   "domain": "diplomacy",
   "impact": 1,
   "title": "Turkish ambassador holds talks with Somali lawmaker Abdirahman Abdishakur",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHBhSnFYQjh4QmtZU1dWRmQ5cWVXOFRncEpmaURaMnBTcUU2LWdVNDRycUpueGowZDdKeFBrNHlpZXZOby1QUlRicEM5TkRJb0h1TGxZMVZnamFaUGtlZUhPNjR1QWlVbGhTa1ctYzk1QmROTG50QjkxN2dRSkxpUXdPX1h6VVpjOHI5bWg0Z05zelVoVW00MW9uQk9mWFRXY1hBV2lxTXVaaS15TE1uaVM4bzlhXzRxaTEwYTVJOUEyUQ?oc=5",
-  "source": "Hiiraan Online"
- },
- {
-  "date": "2026-12-16",
-  "domain": "security",
-  "impact": -2,
-  "title": "Türkiye rejects claims its F-16s carried out air strikes in Somalia",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZ2kzSGp5dWpzUWlfMTNuNzBwNlRjWnVxdDJhUDk1ZHZNZjFnMnJJQW8xeWRIOEpiR0V5bU11OFcyNmVVekhGcHdrRTN6cGNuUUZJNjRSVndLdw?oc=5",
-  "source": "TRT Afrika"
- },
- {
-  "date": "2026-12-16",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "Türkiye approves Somalia’s first ever state-owned embassy building in Ankara",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU01xaEdKSUIzclkxaUtFdFU0NVZzVDlMaHl5NzZsbFZRRERHeEVCVl9NZ0FtUTVyeWtHd0thVWZ5WnFjaFZtam9QakJUN0w3a3pPRXZnWTZzNE95a1FMbVVFeUItOENMZzA1XzhaWnZYQ2k1VHJyNlJsTUhpb05hMHVxQ011Q0pIZ24wMjREbENtblV3anZNSXQyZGFoa3UwSkExTzE5Zk5rVXNldGpvM3JVT2ZXblFkVXpCSGYwemRRZw?oc=5",
   "source": "Hiiraan Online"
  },
  {
@@ -74,6 +82,14 @@
  {
   "date": "2026-12-15",
   "domain": "security",
+  "impact": -2,
+  "title": "Türkiye rejects claims its F-16s carried out air strikes in Somalia",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdlVWLTJLcnV4QS0tZkIxN2NQSk9lLXBETmVxSjczMFM4eHhnaFBXN3FmVUhKeXRJaVl4Z2NHczJyd2M4eWVJbXpsRFJFQTU1dUx4TmdKNVhIMGQxVzBZZEtJdHc3SmFOWU9wSTBXWWtlWkFPRkdjTlVpSGs0bXBvZzRLS1AyM1kwTExCRE11d0U0dVM0enlIblR4S1FYdXVBaHlGRGswVVRZc1dubXZqSkRJb3BiYWtBLWFSU0E0Tk8xdWhLbHpXeDZYa2J5TExUbndxc1JFdFo5UQ?oc=5",
+  "source": "TRT Afrika"
+ },
+ {
+  "date": "2026-12-15",
+  "domain": "security",
   "impact": 0,
   "title": "Uganda army chief demands Turkish exit from Somalia over Baidoa claims",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLU1iNjNmZThpT2pGbkFDRWpxMmRscml6MEk0NzV2YXlFYVNSaExNR2VRMU9rTnUtRTJWUWl5R24wZ01zRU1OaUo3Y1VMcHYxZ2ZWcWVaallPanlOa3kteXNMb3dWZFJEN2lsdjhzT2xFWENIc0d1OWRBWVc2cnI2V3E5dU11WGZJNWMyV1JLQ2d5Zzdz?oc=5",
@@ -113,27 +129,11 @@
  },
  {
   "date": "2026-12-14",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "'We Will Chase Turkey Out!': Deadly Crash Accelerates Uganda's Exit From Somalia | Firstpost Africa",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaHdydHlHMURWa29KV1pZUmN2Y1RtcFpvN3RSREt5LVZtQWdLSXhVVkEwYkdkekkxcmo0c0RlYThDNkVXUkdQeVVjRy1jTTk4T2E3WlNTYUd5WlB3eTZuT1hTdE1oTElCMWNRRlZEMUNUemlSOVhiR1FDSng1QlQweHQ3MjYyNVd5S05VaHNkSTB6bm9aRU51dDdZYUNLRVRiU2gtOG5ySUpXRHZGZ2llZ1N5bFlFcEZWalVzWDZfSGhiRm9JS3lZLWR4NTNiUlhxQzNzNEF5TXYxREpZRjBqbkdmSzZYQlQ30gHuAUFVX3lxTE5yUlNtck9aRkJ1NnpYaG9tMFkyY2xHUjFScktBb3BJbUFOSTNJNlcxOXBXMTV5Qzlpam1GR0QyRHhaYW5pSnh4dkJrdy1EcGgwcmdPOHJFbjd3Y3hmdkNmSUJ1aW93alNnVXJtckdxWmRVXzd6RnZWVGl2d0J6V0ExXzl1OS0xS3F2Y2JkTHAwb3Z2ZDVZVjZ3THA5Y2ZZamJiT2JiSEdmUEk4X1NlZFNHSG5TS1ZCWUZ5VElXNm11Yl9zVmJIdFlrLVQ1UDJXLWlfUFlzYnRlckNfOEV5WjNuRHVsUGVZemQ1dmRMOUE?oc=5",
-  "source": "Firstpost"
- },
- {
-  "date": "2026-12-14",
   "domain": "space",
   "impact": 0,
   "title": "“Somali’deki Türk Uzay Limanı’nda operasyonlara çok yakında başlanacak”",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGhqYWN2NVFLbGhsbURYaXRsZDFVMWlZbTYyWEdsNUVWQWtzSklZamliUVFobGlIS0ZqaXBic2lnTjVTNnk1b3NGVmtpMDRCREpPUkc0TVBLSUl4VlgzSVdIRER4S0FNVjJtU2pTOGlPMnZ5ZXJBT1FmZlprTDZMOGpFR1d3ZFV1RFZIR3o0Sk9MeHVYamc?oc=5",
   "source": "Teknoloji haberleri - LOG"
- },
- {
-  "date": "2026-12-14",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "Dowladda Soomaaliya oo beenisay in diyaaradaha dagaalka Turkiga ay duqeeyeen Suuqa weyn ee Baydhabo",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XNmYwRWpsZEw4N1E4VndtTlhjeTdFN1V1OG4yei1hR0xqUzBEUUdpM0RfaV9FRUtHb3JJVUtxYWpmbFk1Z2dCM01qc0ZqTnBHR1FvdDVHMV9lcHJuUWUtT2ZxSjMxM3JIUzdVQ0dVZ0REd0U?oc=5",
-  "source": "Hiiraan Online"
  },
  {
   "date": "2026-12-13",
@@ -155,7 +155,7 @@
   "date": "2026-12-13",
   "domain": "security",
   "impact": 0,
-  "title": "Uganda army chief says Turkey in Somalia must end after Baidoa",
+  "title": "Turkey in Somalia: Uganda army chief demands its exit",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRkROTndoVGdWbnZkUHF6MndKSEJtVTJOaEVGMWtDelp6RVhqbTN5UjRpM25Tcm44RjQtUDRFT1gzVF9mc3lpUlZ2Z0gzSUF3czFDWWR3UnRCS05vZmVWOURIa0w0VmRjLUIteQ?oc=5",
   "source": "DNE Africa"
  },
@@ -174,22 +174,6 @@
   "title": "Somalia, Türkiye Discuss Strengthening Strategic Cooperation",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUdjWFdENHlua0NEbW9ONC1TUk9CdW9pOTNyVm5FQnpsSUc5YlhjcFBGN3phX0NVaTI1LTVwNkxpOEJLUFdNdkl0dkdVWHZNbUpHbE1JWmpLcU9Pd1VlamZONmxHcHhSblItOTl2V2tmbHlyaHBxdVV1ZlJ6OTFFVjhCT3oyekRqMjJnZWlqcVg2OFpZLTVj?oc=5",
   "source": "Somali National News Agency"
- },
- {
-  "date": "2026-12-13",
-  "domain": "security",
-  "impact": -3,
-  "title": "The Ugandan army commander demands that Türkiye withdraw from Somalia and accuses its forces of committing massacres in Baidoa",
-  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMEFHUGkxRldaektfc3pvak5vZTRKbk5GZVFWSEJtVm5fQTFydW9CN19mX1lnZ3hLZDJyUmdJdDdnZDBrQ21zSFl5dkpTcHlfSU1sajduQlB0NEpvcUZKdFF1clI0TUtfTFZ1Q1BYR1RSMDdwVXhfa1BRTEJITDVZc2tTMnYtcG9pX2dWanhuVGt3bUpyM2E4aXliZE5uR25xbUtqallzeWdPSkR5X2dVN0hudHhFQWZtQU01UTVDcWJVZERkeFktQWhPaEpNenUxNy1QU2xpQ2NiS2JDV0d4X3YzNWFSS1JyN2V3WldDd2RnMllySFR4NTVnS3BuRG8zSWt1WnhZX2NEYmdJbC00?oc=5",
-  "source": "صوت الإمارات"
- },
- {
-  "date": "2026-12-13",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "Uganda Recalls Somalia Air Crew as Muhoozi Demands Turkish Exit",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFBZUmZobVp0SjNDWUJtaFB4Wk9pR29yNlAzX1Q1bV9HS1FpSnFPcUs1MHN0blVyeXljajdJTWNqblZ3bmNoNkZfYkJVa1IwT1BPNTJNUDVQbHBYZlV4eTlZX0k1WHQzMVlIVXhMd1FsMkZpY2E4eUVOQjU0SVZFMGxGTXJDQXdhakRPMkZUSm5VX2tCTS1adXBtWFZmdw?oc=5",
-  "source": "https://streamlinefeed.co.ke/"
  },
  {
   "date": "2026-12-13",
@@ -218,18 +202,18 @@
  {
   "date": "2026-12-12",
   "domain": "diplomacy",
-  "impact": 0,
-  "title": "The Special Operations Pipeline: Türkiye's Long-Term Project to Build Somalia's Police Commandos",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFFTZmNuUzlyQUFnSlFCbUVmb2ZabGRpYXZibTRpVkVaaTVTbGhVa3NNQk9qd2N5NS1zRnNqQm5IY2VBMUhUVlR0WHRLaUhPT0VMZGRNRW01RF9hVG5lbENwSW55TU1qTEtzR1ZFTm83cDFUY2NnUGhLX3VZYzJ2aXpMSUs3djNZRHl2VHJ2TEw4R2JvLVBnM2p4RHNMRVAwTnBjdjBQWVFiOWZwbHpIdVhwYU9Lejls?oc=5",
-  "source": "FTL Somalia"
- },
- {
-  "date": "2026-12-12",
-  "domain": "diplomacy",
   "impact": 1,
   "title": "Somalia’s Parliament Speaker Meets Turkish President Erdogan to Strengthen Strategic Ties",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQalBLRUZGX3gtY2tNRW5oQVV1Tmp4dko5Rm4wak9MVFpVNkg5Vl9ZTGNsaUgwWU5UUktaeXFqaXBNeUJaaEpBNGlZUV9GNjRwNnNOUDhpbXotQ2NHT09VVkdrR2s4TlVGRS1xSzFvUGhvZUJtcGljcFNpRHFVMWlaMHRkUWJoc2I1RUYtYW1yLUVJSmV1TXFLUHkzTkJ6YmQxODZ5dkxnRjlocXNzM3o0UDdYWTJydw?oc=5",
   "source": "Shabelle Media Network"
+ },
+ {
+  "date": "2026-12-12",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "The Special Operations Pipeline: Türkiye's Long-Term Project to Build Somalia's Police Commandos",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFFTZmNuUzlyQUFnSlFCbUVmb2ZabGRpYXZibTRpVkVaaTVTbGhVa3NNQk9qd2N5NS1zRnNqQm5IY2VBMUhUVlR0WHRLaUhPT0VMZGRNRW01RF9hVG5lbENwSW55TU1qTEtzR1ZFTm83cDFUY2NnUGhLX3VZYzJ2aXpMSUs3djNZRHl2VHJ2TEw4R2JvLVBnM2p4RHNMRVAwTnBjdjBQWVFiOWZwbHpIdVhwYU9Lejls?oc=5",
+  "source": "FTL Somalia"
  },
  {
   "date": "2026-12-12",
@@ -289,19 +273,19 @@
  },
  {
   "date": "2026-12-11",
-  "domain": "security",
-  "impact": -2,
-  "title": "Türkiye denies its F-16s struck Baidoa amid Somalia clashes",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQajRpMHRXamFhMlEwcDAwb2F3WU82bXFpSGZnSDJSQmZoRHl1OV92RVhFMFRXYjc4NW1feEFfRTByN21uakdvME1sMkxUSnRkbmJua3V4QV9CSkF4MW4yTEZncEpGeXlIdkJHVVBneHk1Z1ZQbTkyRHIwNHlVcDdoWVdrS2dmZw?oc=5",
-  "source": "Military Africa"
- },
- {
-  "date": "2026-12-11",
   "domain": "politics",
   "impact": 2,
   "title": "Somalia and Türkiye sign agreement to strengthen parliamentary cooperation",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQXEtTEltUE92ZmxBbWlsUXhWYkhVcjQzUV9kdWVOQ1NxN2lBY2FhR2VyYW4tcTA4aExrcm1INEFCamxtTGFLUHl6TVlDZlhIVFNCTzJIODFYdXRKeWRlcllBZE9QVko3dVhpNkx2M0JvUjh4bEN6c29NdTEzV0phZVNxZVdOZU03LUl6Qm9Nel9wbmNrb25aQTlyaXI5RHRRcDJzeG9HTUx4M0tXcTA5eDFWNDBTY01LbVYtUy1LTXFIR2xtZHNj?oc=5",
   "source": "Hiiraan Online"
+ },
+ {
+  "date": "2026-12-11",
+  "domain": "security",
+  "impact": -2,
+  "title": "Türkiye denies its F-16s struck Baidoa amid Somalia clashes",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQajRpMHRXamFhMlEwcDAwb2F3WU82bXFpSGZnSDJSQmZoRHl1OV92RVhFMFRXYjc4NW1feEFfRTByN21uakdvME1sMkxUSnRkbmJua3V4QV9CSkF4MW4yTEZncEpGeXlIdkJHVVBneHk1Z1ZQbTkyRHIwNHlVcDdoWVdrS2dmZw?oc=5",
+  "source": "Military Africa"
  },
  {
   "date": "2026-12-11",
@@ -318,6 +302,14 @@
   "title": "Görüntünün Türk Hava Kuvvetleri tarafından Somali'de imha edilen terör örgütü karargahını gösterdiği iddiası",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeE1tbGhIU2tNNmtxSHVteHBNMktkdVRvQXZfQVNIaDRiSlpZWWdUcTRLTk5KWFo3WU9sX21Bbm9YbG9NSUt5RjMtZElqdl9wVG9zTUJOQ2RldEttcHZRVmpPLUgwYm1vVzl6YWdyWmt0YVAwMldRazFnY3pvUERDUkZsbExhVVRuMkhtQmpIb1JWM0hmZGdiVVl1Z1c3Wjdub2ZLRld0VldIYkMwcWNnYlFoczJ5ZE91UUNXN0hDY0R5dVl5NWxQRmxGTmo?oc=5",
   "source": "Teyit"
+ },
+ {
+  "date": "2026-12-11",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Türkiye'den Somali'ye taziye mesajı - Son Dakika Haberler",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWV9DQzZ0WlZ0dms4Uk84U0hmRnB2SzJnN3FQeGRDWW9JOUJmUWl5Y0Z5ODJEOUNMdFhfVXZ4a2RZSHFfVDlGb0FVYTFlSTE3bEs0VHNjSGJxaGE3dFpUYUx1SzRWZjF3U0xZQjZTUVNJc280NFVickt2UG1fMDQ3OFdPVQ?oc=5",
+  "source": "Hürriyet"
  },
  {
   "date": "2026-12-11",
@@ -362,14 +354,6 @@
  {
   "date": "2026-12-11",
   "domain": "diplomacy",
-  "impact": 0,
-  "title": "Somali’deki helikopter kazasına Türkiye’den taziye",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0RWSkpJZzVpU3AyanM4cE50RVNxd1Y1YzVEY0JCTi02ejRHNzZ3Y0VRbWJubTVBSTlEb3FXQlNWS1JydTFwYm90bWhqeWUwUnEtc0JSUGtQNmR3QWlpaGpMZ1VKX1JPNF9La3Q2UGlPUzY2aGhzS3VWMXJkQVd0THZXRUlkaTRWc2pRbWt3?oc=5",
-  "source": "Canlı Gaste"
- },
- {
-  "date": "2026-12-11",
-  "domain": "diplomacy",
   "impact": 2,
   "title": "Türkiye ile Somali arasında hangi anlaşma imzalandı?",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeVVsNUE3enR2UU9lQVYxUTFLMzUtMGhUX2pmREprVWxueGFITjhLMDM0M2R5N1k1SEtVaDNXQWlZd1h6dGJtWVIteG5kQWpBd3FhNDNzVW9ZcjZTRjNPeFdxN016WXo3a3V6dWJidHBFcVB6T2ZoZkhWQU1sNjkzQjFkTXp4dVE?oc=5",
@@ -401,11 +385,11 @@
  },
  {
   "date": "2026-12-10",
-  "domain": "economy",
-  "impact": 1,
-  "title": "Alkan Meets Somali Officials as Turkish Trade Surplus Reaches $335 Million",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUQwVldod25jMGRHQzEzMW5ITmFVN00zSEIzMXZqRFJaVUxPbTJNWWdESHZHaWRMZWh1T3VXUU9QQlBuNkdNdWJfbWg1eU5HenhKZTduQzdGZnI2d0puY1NNV3NZSTYyVTVtTjdua2x1c25BeXFZMTB1RFdkU0dXYTRFT3NFTDJVUVhoVVZ5RkVWTS1WSElfSHpZckFIdw?oc=5",
-  "source": "FTL Somalia"
+  "domain": "security",
+  "impact": 0,
+  "title": "Analysis: Ankara Says It Knows Who Is Trying to Destabilise Somalia Through Al-Shabaab",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSGpPRmkyM1YzaHNmeWg0TE54SHU0RWJ4Z1dobUpLYWtMRS1NY3BNeVZWMEF0b3N5MlJVXzItZDZTRVB3NGxELUZ6b1FzRXdSSjBFak1sZDg5NHd0VHZySkxMMkdrYlhxWm9aVGJWdkJweWdjRFhQZVUxZnJhYzZJY2d2Rjl3Nnl1d1ktVy1jYlBFVnFoR0xSSnF0aE9kdy1FMlFxdUo2T2R1VC1yd0Zmd01sQldyZ3pjbXNxbklMRzBEQVNCUlVaOWJmQzZmcDFPTlZLWURB?oc=5",
+  "source": "Garowe Online"
  },
  {
   "date": "2026-12-10",
@@ -523,17 +507,25 @@
   "date": "2026-12-08",
   "domain": "security",
   "impact": 0,
+  "title": "DMM'den, \"Türk F-16'ları Somali'de hava saldırısı gerçekleştirdi\" iddialarına açıklama",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcU1oSzlXT2ZySGhkckVIZm1QN29Kb3J4QUhpaWI3QnFSWlRZNWR3WWhYbmRNTVFnTVlMMFBHRmxnWjNrTTQ4U3ZxTkZaUjFtMXBIckhORDE5b21xTmUxN3lvbnd5eW5QTTZuSGVWbUJiVVVQeG5KZklNMWZoTm5Yd05rUF9UTU83U1NUSjBQWlN3V3NocWdTX1VwTzBMcjBGclhVaXZ4ZWRpY2dMQVpkM3NVSWpLVWRJYk9xeFpFcEdPZ2xV?oc=5",
+  "source": "Ekonomim"
+ },
+ {
+  "date": "2026-12-08",
+  "domain": "security",
+  "impact": 0,
   "title": "Türk F-16'ları Somali'de saldırı yaptı mı? DMM iddiayı yalanladı",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWttWHhpNUVSRXhtTks0VlRvRlk0WTJCcl9HbHRlMGlPbkJwSmRRQ1FYNllOX1RSTHZFUzVRMFRCUmEyZGFsZ2FxSkhWZXlhT0lBNG5xSk9pSXpaeFBreFl6WU11ZjFzdjJtNk50SnpzcUNrNDJILVRMWGJjaENFbXlSSDNzcWwzWEVzaEJnVWZRSkZj?oc=5",
   "source": "Haberci TV"
  },
  {
   "date": "2026-12-08",
-  "domain": "security",
+  "domain": "diplomacy",
   "impact": 0,
-  "title": "DMM'den, \"Türk F-16'ları Somali'de hava saldırısı gerçekleştirdi\" iddialarına açıklama",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcU1oSzlXT2ZySGhkckVIZm1QN29Kb3J4QUhpaWI3QnFSWlRZNWR3WWhYbmRNTVFnTVlMMFBHRmxnWjNrTTQ4U3ZxTkZaUjFtMXBIckhORDE5b21xTmUxN3lvbnd5eW5QTTZuSGVWbUJiVVVQeG5KZklNMWZoTm5Yd05rUF9UTU83U1NUSjBQWlN3V3NocWdTX1VwTzBMcjBGclhVaXZ4ZWRpY2dMQVpkM3NVSWpLVWRJYk9xeFpFcEdPZ2xV?oc=5",
-  "source": "Ekonomim"
+  "title": "Somali’de Türk jetlerine saldırı iftirası! DMM’den iddialara yalanlama",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRm5VTTdnbmF4UTdEX0lKRDc1QUxFWHU2amI5XzJ0YjVFSVRmSmNtT3dveFJ4ZXpuTld1eWFzTVlkVHF2dmk3UWJNX0l2YnhzaGtRNl9KYk9JbDJCTnM4TXo1UUZQUlY5dDZJenBrc0FYWkpQUkFiMnNIUWp6bGU2WmNtOTl0d3hyaG5xUmN6OWotTy1rQ1RtYlFta1FtUHc?oc=5",
+  "source": "Takvim"
  },
  {
   "date": "2026-12-07",
@@ -542,6 +534,14 @@
   "title": "Somalia breaks ground on naval headquarters with Turkish backing",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTnE4QW1IVy1LRVphX1VWcTkzWjBsNUYyU2ZHOW53NHdXODU0Y2NmNjBPN3NRU3Z4Tlo0ZmdFVk5iM0N4M1hZc2JsejNpRW1CeUVxVERxVW1ISVFpTGRIeVY1YVIzdDNYQ1d6WXJRdnNzalBpcldCTEZ2X1VMLVA0TXl1cTlGay1PRnBlMlVXemZYQQ?oc=5",
   "source": "Military Africa"
+ },
+ {
+  "date": "2026-12-07",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Türkiye’s Hakan Fidan calls Israel’s Somaliland recognition ‘unacceptable’",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGk1NzNGN2hCUDVNT0c2MXlxNmdGSE5GT3F3UXZYVjlwRWpMcW1RQU5Db3pOdm1NS1Y4Y2pSQld5anNqVVQwdFByckdOTEdkdG10YzNlUDhvQnZBWFF0TkhzNmZaZ3VZRmRRSXpsV3h6TnQ1UDFCZndwZ1N5OUkxQkpfekVrN3M1UUtrZlJtc1JISGNRSDFEamFxWHJKSVBxZmk3eGZZUWhBckE4bE9N?oc=5",
+  "source": "The Africa Report"
  },
  {
   "date": "2026-12-05",
@@ -712,6 +712,30 @@
   "source": "Hiiraan Online"
  },
  {
+  "date": "2026-11-27",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Somalide hava saldırısında Türk SİHAlarının kullanıldığı  iddiaları yalanlandı",
+  "url": "https://www.trthaber.com/haber/gundem/somalide-hava-saldirisinda-turk-sihalarinin-kullanildigi-iddialari-yalanlandi-964697.html",
+  "source": "trthaber.com"
+ },
+ {
+  "date": "2026-11-27",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Somali üzerinden Türkiyeye kara propaganda ! DMMden  Türk SÝHAlarý  iddialarýna yalanlama",
+  "url": "https://www.aksam.com.tr/guncel/somali-uzerinden-turkiyeye-kara-propaganda-dmmden-turk-sihalari-iddialarina-yalanlama/haber-1717992",
+  "source": "aksam.com.tr"
+ },
+ {
+  "date": "2026-11-27",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "DMMden Somalideki Türk SÝHA Ýddialarýna Yalanlama",
+  "url": "https://www.memurlar.net/haber/1185444/dmm-den-somali-deki-turk-siha-iddialarina-yalanlama.html",
+  "source": "memurlar.net"
+ },
+ {
   "date": "2026-11-26",
   "domain": "diplomacy",
   "impact": 1,
@@ -747,14 +771,6 @@
   "date": "2026-11-26",
   "domain": "security",
   "impact": 0,
-  "title": "Turkish-Made Missiles Identified in Deadly Somalia Airstrike, Investigation Finds",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2oyR0V0VXloT2Z4OVlBdmJLYW55b2RIdEdCUnhoU0x5UDREbkVoODQ2QUZ1T0hmcy15NmVVcVlnWHJsWDdISm9yNEs5ZC1QNmN3Tl9lT3ctS0YwVS0xdUJkQUVPMU9rY2RKeXBfUkZ4YnZRQWRsVjZxMllOLVJDOEZpbEh5cUVubnFBZTRYMV9HZkFpWGJkaWFMSnNtcXVyemtuZFl3TGMtdXVQVC1JTy0tanF5NlFIU1dnSU9uZHljSWhw?oc=5",
-  "source": "Garowe Online"
- },
- {
-  "date": "2026-11-26",
-  "domain": "security",
-  "impact": 0,
   "title": "Yabancı askerler Somali'den çekiliyor: Türkiye'nin rolü artacak mı?",
   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lZi1GOERrNy04V3NJNm5yVkZCQzFLMmVSR252d3pReG1URFRoVzVLQ2Y2ZnJkNEczSFVlblBKWk1VSTZtb25pNTA4d2c?oc=5",
   "source": "Independent Türkçe"
@@ -766,14 +782,6 @@
   "title": "Defence 24/Polonya, Türk F-16’larının 11 Bin Km’lik Uçuşu ve Somali’deki Askeri Varlığını Gündeme Taşıdı",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzZwa3dfbkRtUjhZbHFVUmlpRmNtM1BqQVl3SVREbW1Ec1JWM1pScXBZc0ZUVzNKcV9NRFpwWF9zSjBWbzdQYUVwOGpYMWRiMzNlRUlpX1dFcFBjemNnd0pydEZMMXZnOWYxT3J3RkpESVdmVGlSc0lEdXlWcHZzakJEZGpsZkRYazNSVGl6ZmpPOUR2ZDJtZmZfc0FPWmcwa1RmaEg5N0FXZ2c4WThCMXo1anVPODhNRHJwc1lsRk4wek9FZmp6QW5Fc183M1NXT2lEc1hCRVJtT09EWnc?oc=5",
   "source": "Stratejik Düşünce Enstitüsü"
- },
- {
-  "date": "2026-11-26",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "Türkiye ile Somali arasında deniz güvenliği iş birliği derinleşiyor",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFlQa0xlNWFwcDJCUUV3SjQ3elJuZy1TYnN2WWR2clRxWTlaMGd3Y3VVSWkzdVZPTkpWbGNVVnFjTEdXMlNZY0NxSXVhYXhVeDJ0c29VVFd6R1VkbEI3X0RJYnZPWGFJb0ZKc1lKcENsSmUxNWYtb1VYMEpCa1pDdFIyYzRtQTF1UERMSWVKOUJtRU5GVkRTZg?oc=5",
-  "source": "Tabya Dijital"
  },
  {
   "date": "2026-11-25",
@@ -803,17 +811,17 @@
   "date": "2026-11-25",
   "domain": "diplomacy",
   "impact": 0,
-  "title": "Türkiye'nin Somali'deki uzun vadeli planı ne?",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVzRmcTB6QmxRSWtHYjVmTmR4SlRQZVBteWpiaklpY2R6UG4taGFNRkhrSFA2LTNGMzB5djVnWFJvd0xIVnJzazJLckdnX2ZXYnFCSGVWcHNvY2t3ZUdqZk9kSnVIR2NreFR1dkFoajE0amtwOUkzTWV5aHRZZm5VWVRSN1PSAZQBQVVfeXFMTXN6MWNYd3hGYnprb0I2LU5VLTNBd2tPNXVaSUpTa2oyems2dlVDTTI4VHdoVXZVYTlxTGwyMmV3UFdKSnp3UFFPbGc2TnN6ampLNFhhcFl2UkhPWmlfX18xNjVqdjdQa21ROEppNVdyUnNzcWZiMHJ4eGdiYlZlV1lzZjIxZTZhRFl3WHozOFptWmZIRg?oc=5",
-  "source": "Mepa News"
+  "title": "Afrika Boynuzu'nda mevzilenme yarışı: Türkiye, ABD, İsrail ve BAE, Somali'de neyin peşinde?",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0trTWlhQkUwNmJUdnNZQ3JMWUN3UnpaVERGMGVhWnpSSHdud0dnaWVrTnlIV1F4TFMxR253aUNJT05rZFlZeEh1SE81WWoyWU1tSlBDcW15WTl5QWEyU0g0UllJZ3BESi1qOVVsTnNuaVpfRU42UGQ4amVXVFdQdUUxVmJnSjRnU0RTeVl2Z243a2RCaVhGLXVjblJJa1hGVE8tTkRpcHB2TW1oTmVnbk1OT2w5UWxZeDNQSElIWQ?oc=5",
+  "source": "soL Haber"
  },
  {
   "date": "2026-11-25",
   "domain": "diplomacy",
   "impact": 0,
-  "title": "Afrika Boynuzu'nda mevzilenme yarışı: Türkiye, ABD, İsrail ve BAE, Somali'de neyin peşinde?",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0trTWlhQkUwNmJUdnNZQ3JMWUN3UnpaVERGMGVhWnpSSHdud0dnaWVrTnlIV1F4TFMxR253aUNJT05rZFlZeEh1SE81WWoyWU1tSlBDcW15WTl5QWEyU0g0UllJZ3BESi1qOVVsTnNuaVpfRU42UGQ4amVXVFdQdUUxVmJnSjRnU0RTeVl2Z243a2RCaVhGLXVjblJJa1hGVE8tTkRpcHB2TW1oTmVnbk1OT2w5UWxZeDNQSElIWQ?oc=5",
-  "source": "soL Haber"
+  "title": "Türkiye'nin Somali'deki uzun vadeli planı ne?",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVzRmcTB6QmxRSWtHYjVmTmR4SlRQZVBteWpiaklpY2R6UG4taGFNRkhrSFA2LTNGMzB5djVnWFJvd0xIVnJzazJLckdnX2ZXYnFCSGVWcHNvY2t3ZUdqZk9kSnVIR2NreFR1dkFoajE0amtwOUkzTWV5aHRZZm5VWVRSN1PSAZQBQVVfeXFMTXN6MWNYd3hGYnprb0I2LU5VLTNBd2tPNXVaSUpTa2oyems2dlVDTTI4VHdoVXZVYTlxTGwyMmV3UFdKSnp3UFFPbGc2TnN6ampLNFhhcFl2UkhPWmlfX18xNjVqdjdQa21ROEppNVdyUnNzcWZiMHJ4eGdiYlZlV1lzZjIxZTZhRFl3WHozOFptWmZIRg?oc=5",
+  "source": "Mepa News"
  },
  {
   "date": "2026-11-25",
@@ -830,6 +838,22 @@
   "title": "Ciidamada Turkiga oo muuqaal ay baahiyeen ku muujiyey halka laga dhisayo saldhigga hawada sare ee Soomaaliya",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hVmw2bXJyTi04UVJ5S2c4WmxvSW1rWkJ0NEl6Szd3cmdGLVpDbnZuNE8taVAxWnJ1VllrLVZ2V1NUWno3VjVKbmx1dTRRRFpKeV9ldllGcEJCZXpSLXVhUjBuMVJKckdkQmZHOURHT0k0UFE?oc=5",
   "source": "Hiiraan Online"
+ },
+ {
+  "date": "2026-11-25",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Türkiye - Somali deniz işbirliğinde yeni karargah temeli atıldı",
+  "url": "https://www.habervitrini.com/haber/turkiye-somali-deniz-isbirliginde-yeni-asama-karargah-temeli-atildi-1795556608126",
+  "source": "habervitrini.com"
+ },
+ {
+  "date": "2026-11-25",
+  "domain": "energy",
+  "impact": 0,
+  "title": "Soomaaliya oo ka qayb gashay shirka fatwada ee Istanbul , Turkigana kala hadashay horumarinta zakada iyo waqafka",
+  "url": "https://qaranimo.com/soomaaliya-oo-ka-qayb-gashay-shirka-fatwada-ee-istanbul-turkigana-kala-hadashay-horumarinta-zakada-iyo-waqafka/",
+  "source": "qaranimo.com"
  },
  {
   "date": "2026-11-24",
@@ -874,18 +898,18 @@
  {
   "date": "2026-11-23",
   "domain": "security",
-  "impact": 2,
-  "title": "Somalia Begins Construction of National Navy Headquarters and Turkish Naval Infrastructure",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjdxU0FlWDJoMG5jblhYUW1GOS1ZNXI3ZmhReEJwTzBWMndOLWpjSzJYd01VMHo0NFZWOWo2NVczdVE0eS16ci1wcW1pTjFKTkFMemNMb01WZjBQUVoxX3I2QVA1ZlA1MFY0bnNrOUlGWjhUX1pRaWdTaGxnVEdnUGtCcVFpWklJSHM0TjNXMVEyeTBSandWN0JtZw?oc=5",
-  "source": "Мілітарний"
- },
- {
-  "date": "2026-11-23",
-  "domain": "security",
   "impact": 0,
   "title": "Türkiye’s Expansion in Somalia and Berbera’s Rising Military Power",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnA3UnltTTliUU95X3Q3SFBiRkpzcVBuQTZzVFR5SEE4Z0hFUkRUalRnQzE4Tzkyckh2YlBDZWFoZmgzMzY4WThabHZodHBxbnNlc3NBaDdjMjdNSDRmZnlZSUN4dUFfTGd2cDBmVUl2T2paYjVNMnprTE1idVZWVTl0VjZVQXAwNlhvQXV0aEIzdFJzSlozVDBWeXZjQQ?oc=5",
   "source": "The Times of Israel"
+ },
+ {
+  "date": "2026-11-23",
+  "domain": "security",
+  "impact": 2,
+  "title": "Somalia Begins Construction of National Navy Headquarters and Turkish Naval Infrastructure",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjdxU0FlWDJoMG5jblhYUW1GOS1ZNXI3ZmhReEJwTzBWMndOLWpjSzJYd01VMHo0NFZWOWo2NVczdVE0eS16ci1wcW1pTjFKTkFMemNMb01WZjBQUVoxX3I2QVA1ZlA1MFY0bnNrOUlGWjhUX1pRaWdTaGxnVEdnUGtCcVFpWklJSHM0TjNXMVEyeTBSandWN0JtZw?oc=5",
+  "source": "Мілітарний"
  },
  {
   "date": "2026-11-23",
@@ -936,6 +960,14 @@
   "source": "Eskişehir Durum"
  },
  {
+  "date": "2026-11-23",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Turkiga oo loo jeediyey eedeyn la xiriirta Soomaaliya",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUEtaTGFXRkEwYjM0ZVpLaFpGRnM1U193N1ZBT25ybWhjZE9iaXFTNEJJUmI2azZINnFGT2tZMC1MQngwR0ZBeEJSa1Q3U3VXWWNHb1lQcUFYUGUyV3RwRzhzWGhzd2VyZkZteGlWTlZCb0FKVWRvLWZkNE9pWWtKazhnaWxXVllLRmtUWTh1Y0twemkxUWhwNGRPcXdWbjA?oc=5",
+  "source": "Garowe Online"
+ },
+ {
   "date": "2026-11-22",
   "domain": "security",
   "impact": 0,
@@ -962,14 +994,6 @@
  {
   "date": "2026-11-22",
   "domain": "security",
-  "impact": 2,
-  "title": "Somalia begins building three naval facilities with Turkey’s support — Jerusalem Post",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPamVqX0NBQjJzSno3V0k5NDFSeFE4Q3pyU1BoWkp0SzNhcDZvTG9hWlNXRmdFejU1UERtWkNwN3dlQklxc0F2akNmVVBybURFdTNWbGdFRVZzbTNwdXZaMV9QQ2hGcU8wclh5cW5PZ3FncTFZYVIxTFBTU19jWG9QQnd4bHY3dUdOQTFvdUFsRExlTUNtQUxfUUZfYmU0T080RXBXZkJ5V1lDOUM4dWVKQU9zNy1tVDBwTEdvZ3N3?oc=5",
-  "source": "UA.NEWS"
- },
- {
-  "date": "2026-11-22",
-  "domain": "security",
   "impact": 1,
   "title": "Turkish Armed Forces Chief Visits holds Talks on Defence and Security Cooperation with Somali officials",
   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVA2YTdpZzlPMmh4ajB1TWpzbW81ZmxXZ1BYVi1YbUpJY2piY3hVaFVXS2pPbjRhb2gzZG1PbndjRDZDR1VHM1lzNi1SZTVRRGQ5VEQxOXo0ZkVQcHhoejhZNHdCU3BpbUhfTFlqVV9QdllKOWxWYWptQUVwZlNTeWZQUXNKR19CMVBiTnRiYldqbG5kNHZDS21EZTlvd1ZUcDRqck1oMTdXR0VyMDJJLWd1WU1ydzBhNUdLMXFLOXhqdHZLaWg1VUFB?oc=5",
@@ -978,10 +1002,10 @@
  {
   "date": "2026-11-22",
   "domain": "security",
-  "impact": 0,
-  "title": "Somalia, Türkiye deepen military ties with new joint naval base",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1OTZFNjBoaHF1bG9BVHN2TTVHWm5XVUhTUUsyREpLa3dkNnpsN180VV9Dd3J3dmF2R3dNeWxJYWtVNDFveE1qREpHdzdvR2ZBbkQ0?oc=5",
-  "source": "شبكة تواصل الإخبارية"
+  "impact": 2,
+  "title": "Somalia begins building three naval facilities with Turkey’s support — Jerusalem Post",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPamVqX0NBQjJzSno3V0k5NDFSeFE4Q3pyU1BoWkp0SzNhcDZvTG9hWlNXRmdFejU1UERtWkNwN3dlQklxc0F2akNmVVBybURFdTNWbGdFRVZzbTNwdXZaMV9QQ2hGcU8wclh5cW5PZ3FncTFZYVIxTFBTU19jWG9QQnd4bHY3dUdOQTFvdUFsRExlTUNtQUxfUUZfYmU0T080RXBXZkJ5V1lDOUM4dWVKQU9zNy1tVDBwTEdvZ3N3?oc=5",
+  "source": "UA.NEWS"
  },
  {
   "date": "2026-11-22",
@@ -1016,12 +1040,12 @@
   "source": "Somali National News Agency"
  },
  {
-  "date": "2026-11-21",
+  "date": "2026-11-22",
   "domain": "security",
   "impact": 0,
-  "title": "Somali Navy gets new HQ as Turkey deepens 2024 defence deal",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HQ0ZqT2xlN3ExV1R4YzRBUkh6MW1vZGZrdU5LVS1vMWNQbVo1THZLcUs4R2I5UXR3ZUMzR2pHMEJFMXJYT25RRE13TDAtY3ZMZTFyeENTMl84VVUyRzRqTktSWG9nWXUwX25aUkxfeTZSMEtQ?oc=5",
-  "source": "DNE Africa"
+  "title": "Turkey aids Somalia in breaking ground on new naval facilities",
+  "url": "http://www.jpost.com/international/article-915680",
+  "source": "jpost.com"
  },
  {
   "date": "2026-11-21",
@@ -1030,6 +1054,22 @@
   "title": "Turkey approves deal to build new Somali embassy in Ankara",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXhvWU9YbXAtNmc4UnU0aXBHSll0VEdkXzJOdU43bENqSjR0NUlRMHp3SzRkeS1fZy1naDE5dUJCakJtXy1OQWlfS0dfVU1mMWNLSXZyV2RILVVJWjVqdWtKNTJoQkg4c2xhbl9NWlJfaXhQUWpPQTdWa2gyb0cycDlVVFJtX2tuZ0xuZVgzdmRvVFl0VG5UMFc3ZnE3RFdpQ2c?oc=5",
   "source": "Somalia Today"
+ },
+ {
+  "date": "2026-11-21",
+  "domain": "security",
+  "impact": 2,
+  "title": "Somali president hosts Türkiye’s military chief, pledges stronger counterterrorism efforts",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHpwUDFrOVhKbkJXaVo2NExTV3BHZmNyZkpqNHJ1YnI5dllpcEVlSkt3d0lPTC04UjVCdXV3Zm00c3ctQVcwUUdqUmhEblI4T3c0UEpCb0c4Y2F5QzlyUVM2X2JFSHFuMy1uVTYtNlZFNFJIS1lZdzcwenVya29QNXlJZEd6S1VpYmRmd1MxdHM5OWpyTW5tcHBZZTcxZEk3U3BablFOZjUzbEhuWDhVTG5Hb0V5cXE1dUNPcHNDMFFfdVJSbUgxZFRRQUkxRkk?oc=5",
+  "source": "A News"
+ },
+ {
+  "date": "2026-11-21",
+  "domain": "security",
+  "impact": 0,
+  "title": "Somali Navy gets new HQ as Turkey deepens 2024 defence deal",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HQ0ZqT2xlN3ExV1R4YzRBUkh6MW1vZGZrdU5LVS1vMWNQbVo1THZLcUs4R2I5UXR3ZUMzR2pHMEJFMXJYT25RRE13TDAtY3ZMZTFyeENTMl84VVUyRzRqTktSWG9nWXUwX25aUkxfeTZSMEtQ?oc=5",
+  "source": "DNE Africa"
  },
  {
   "date": "2026-11-21",
@@ -1051,25 +1091,9 @@
   "date": "2026-11-21",
   "domain": "security",
   "impact": 2,
-  "title": "Somali president hosts Türkiye’s military chief, pledges stronger counterterrorism efforts",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHpwUDFrOVhKbkJXaVo2NExTV3BHZmNyZkpqNHJ1YnI5dllpcEVlSkt3d0lPTC04UjVCdXV3Zm00c3ctQVcwUUdqUmhEblI4T3c0UEpCb0c4Y2F5QzlyUVM2X2JFSHFuMy1uVTYtNlZFNFJIS1lZdzcwenVya29QNXlJZEd6S1VpYmRmd1MxdHM5OWpyTW5tcHBZZTcxZEk3U3BablFOZjUzbEhuWDhVTG5Hb0V5cXE1dUNPcHNDMFFfdVJSbUgxZFRRQUkxRkk?oc=5",
-  "source": "A News"
- },
- {
-  "date": "2026-11-21",
-  "domain": "security",
-  "impact": 2,
   "title": "Somalia, Türkiye Pledge to Deepen Security Cooperation During Visit by Turkish Military Chief",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnF4d1kwbHpNdjdmeU0xbnE5WHRkTDQ1NFFMOTNZSnhaNGQ1UElFeG5ENi1ES0RjbEhPYl9HMjl2Z25ud2NqMFdjaktlUVJsWVViMExwWVFBMGd3Z3hLNW1aY09PeDR1M3NSZmJVZEJLejNUT2lLTnNzekNyLUZuZ04tUndtUThLdWRkUzh5Qk9ja0t0SzAzVU1vbjl1M0lTWXdLVTFKY1VKMTJlQTU5NnBjcmpkUnAwM2pF?oc=5",
   "source": "Shabelle Media Network"
- },
- {
-  "date": "2026-11-21",
-  "domain": "security",
-  "impact": 2,
-  "title": "Somalia, Türkiye Vow to Strengthen Security Cooperation as Naval Headquarters Project Begins",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQelFLRVlyOXUxSjBqZzlOTEdLN3BnX1VmR0pGeGdNOVpHbXRlMzZ2R2FrZ1FiazZpUExUM0JxOE5CcW1YNGVZQkZhTFE2aHhqcGtVanlwSEhHUUNxbW9XbElkWWpyYTlaRHNneWNwR0hISm5nanEyMHlwbUVKTGR3NE5zbEw2OHBaV2M5VVJiWUdJay1qc3BheWN0VnJIRzBBZDRHNU0yQ3RsWnVUbmNJVlN1LTQzZ1FYS0tXZ0Z1b2xDUQ?oc=5",
-  "source": "Horseed Media"
  },
  {
   "date": "2026-11-21",
@@ -1081,27 +1105,19 @@
  },
  {
   "date": "2026-11-21",
+  "domain": "security",
+  "impact": 2,
+  "title": "Somalia, Türkiye Vow to Strengthen Security Cooperation as Naval Headquarters Project Begins",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQelFLRVlyOXUxSjBqZzlOTEdLN3BnX1VmR0pGeGdNOVpHbXRlMzZ2R2FrZ1FiazZpUExUM0JxOE5CcW1YNGVZQkZhTFE2aHhqcGtVanlwSEhHUUNxbW9XbElkWWpyYTlaRHNneWNwR0hISm5nanEyMHlwbUVKTGR3NE5zbEw2OHBaV2M5VVJiWUdJay1qc3BheWN0VnJIRzBBZDRHNU0yQ3RsWnVUbmNJVlN1LTQzZ1FYS0tXZ0Z1b2xDUQ?oc=5",
+  "source": "Horseed Media"
+ },
+ {
+  "date": "2026-11-21",
   "domain": "diplomacy",
   "impact": 0,
   "title": "Ziraat Katılım Restructuring Under Turkish Wealth Fund Tests Somalia's Fragile Financial Oversight",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa21mWFVhbmdWWkNXbkRqSGRtaFM0c1VZeUJZaVZacjMtWlRKa1p1SjdoN1EtT2tXajhEX2ZNT2dfTGVxUDh6emxvRzN5QlhkZ2JGUm9DbHE1UUd2OUNVNnR0M0Z2ZmV5NThwRWE0WGhQOThJSVlPeU4zQ1BQaTAyc3l1MmhiV21aWjJYQ3NsTGRVVXBURmVMaC02c25RMGRmLVZDOTRpTWFGSWdBTTZOM0hXS04xU0FhMnMwS1lR?oc=5",
   "source": "FTL Somalia"
- },
- {
-  "date": "2026-11-21",
-  "domain": "security",
-  "impact": 0,
-  "title": "Turkey and Somalia lay foundation for Barbaros naval base and space station in Mogadishu",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN2FlSk9zcUtOejRYZTdSVFlHaTR2Ym1zeHludzdaeVhjR001Y0N1RmV2SGcyVzdpRVA0aEdhcTEyQmtQMnVDYjRQN2JIUzRCWXV3bGNtLVlfLXI0NjVqZkdXWVU4M1hVelkyVi1hT2s0Tm0tejNOSTJyVjZFZVRxTk1NRDVJSDNMY3NPS3pUX1Nfb3gzb3Utc2M1ZWdtNmpJU3NvUkdaeWM4V2swc3BZOWdzaHMtSE1qZW1qU19SeHo0LUU5VXAxSDlKX0k0RjU5?oc=5",
-  "source": "ssbulten.com.tr"
- },
- {
-  "date": "2026-11-21",
-  "domain": "diplomacy",
-  "impact": 2,
-  "title": "President Hassan Sheikh Defends Somalia–Türkiye Agreements, Says They Have Caused No Harm",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYXM2cmNIZHl5WmtxdDZtUEZ4TjR3WXdTN0ZXbVZiUHVDX3pqREFrZEpBRzNPcnR3eDFaYzRGdDd2NWREdXljUm9QTTV4azNhT1VYakRTbkd3YU44NHp2NGZtbWFmN2RlRzRLcG1Oa2phanFuRmZ2eHQzbDdPd2pyRzQtbDRsbHdpS3kzOGxydG03YlFxbmMyTDU5Z01XcDR6U2pKbGZoYzJkQlNYMWR0TU9BOWlVZzFiZkE?oc=5",
-  "source": "Dawan Africa"
  },
  {
   "date": "2026-11-21",
@@ -1121,6 +1137,14 @@
  },
  {
   "date": "2026-11-21",
+  "domain": "economy",
+  "impact": 0,
+  "title": "Somali Türk Görev Kuvveti Komutanlığı'ndan 330 çocuğa giyim yardımı",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDVkMmp6OGZ3UjhHZFZpTnB5YUVURGVieGNfeWpHTmNDVkRGdWMwQjc5d3NZSzQxNFpjTFI0aTlDWW9rNXBOb2YzSW1VSUtjUFhRcGtrM1Rtam15ckhIYXVfQXdWbXluWXgyYVN1UUMxODJJdG82THlRTUtzTTlFZDR0aHN3blZDUVlBSk1zMERZYXdSS3JYdkxtTFZya05hdzl0c2ZB?oc=5",
+  "source": "DHA | Demirören Haber Ajansı"
+ },
+ {
+  "date": "2026-11-21",
   "domain": "diplomacy",
   "impact": 0,
   "title": "Türkiye'nin Pakistan, Somali ve Suriye ile anlaşmaları Resmi Gazete'de yayımlandı",
@@ -1129,27 +1153,19 @@
  },
  {
   "date": "2026-11-21",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "Türkiye, Somali'nin Ankara Büyükelçiliği binasını inşa ederek hibe edecek",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUdHQ0VxV1dzTkJsOWtnNm93R1RHTkRlOXdGOGEydnQ0ZFpQVzJzNGhLTUxiV2lreGFfeElfdkpDdG9FYXlPS0tQVFNNQUt5MlhXQ1JiajlYTTQtcVZyTDBkYTBfQ3JPTVJqalBZUU1USG1UalljRmsxLWpKbzg5M3hFMHFySG1sNU9KX0xsUXhJamRSel9jWjdUWXR1cElSa3U2UmRMTTdpVG00c3ZVUw?oc=5",
-  "source": "Afyon Star Haber"
- },
- {
-  "date": "2026-11-21",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "Türkiye-Somali Ortak Deniz Üssü inşasına başlandı",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUmhlb2Q1UXRoNk1rMGtTVkhweHlHOUhpYW9aWkM1cE01OVVIOFk1Tl9YZGhWcnZhVXBYLXRDQkJETGpiMHdsaUgzN2JUaS02NS1INEdlN0w5d3ZRTDFtbG50U1daczhlMlRoa3J3S3Q0bWVkdjBaS0VWQTZQX0lSRjFOMkJoSHR3Sk5EVkFxeTc1WUVqbG9QVXNPblFwczg?oc=5",
-  "source": "ssbulten.com.tr"
- },
- {
-  "date": "2026-11-21",
   "domain": "security",
   "impact": 0,
   "title": "Türk Deniz Kuvvetleri Somali açıklarında refakat ve koruma görevini sürdürüyor",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2lRYk1GazJPdG5GWkFDWFlYVTZIdmFFaTBaOXVUUnlGN2NLTDVsb09lb1BOVmxQbFVwVzlUbGhqUE96RVVOcVVNV3ZuOENCNWIzVUNPVjhVWllsNHlVYy0zdzJmMXg1MVZscWZKaWRyWkJ3RUc0VnI3MGtxVjRBOGRTUUFEN1VJai0yc3J1XzFlaW5MSGFSWVFGMkhzR1ZoRnNxanZpX19qN0FSQjJUUXN6YnVTZkFkZXVfb0RBdw?oc=5",
   "source": "ssbulten.com.tr"
+ },
+ {
+  "date": "2026-11-21",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Türkiye, Somali'nin Ankara Büyükelçiliği binasını inşa ederek hibe edecek",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY082TzAzZmJWYW1lZzRTNVB4TXJsMWNWSm1xWGhOS0hBTTJ3QlY1NFhmMENIUmlRMGZPcndTSmtYWmR2U1ZBRkFRcmFTVTQzNWJLelpWbThfRGZyaU8xSE1OcExZSDRjaVh2WjNsdmtKMXJUSXNaUExSNEJuZEdGMUdUUFppXzhEOHF0U09BZVB3dHk2cXBuWlM2ZTE?oc=5",
+  "source": "hibya.com"
  },
  {
   "date": "2026-11-21",
@@ -1203,17 +1219,17 @@
   "date": "2026-11-21",
   "domain": "diplomacy",
   "impact": 0,
-  "title": "Turkiga oo lix markab oo dagaal usoo diray xeebaha Soomaaliya si ay u ilaaliyaan howlgalka shidaal-baarista",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11YnduNW5jdlVvcWp6MU45MnhsNE1Nd19EcmEzUTNYMmV0ZFFFNFJLT3N5MmZWazF5UGxDTUpnVllaeHdMeTloaVhOdjVYd2JZbVdVNnh5MTdheGUtQjVWZU1Wa1hMeW12S2VmMlUtTVA1QkE?oc=5",
-  "source": "Hiiraan Online"
+  "title": "Ciidamada Badda Turkiga oo sii wada ilaalinta maraakiibta sahanka shidaalka ee xeebaha Soomaaliya",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFB5cjJFTllUT0NRZnQ5NTE3LTdSZWRqSE1lV1I5aWRrd3M0NFozTEVBZnBIMXRCZExWeW1zQ1hSX3lWOElNajJXNDlMQTRKQlNRT0lnaWoxYVg1RW9lb2Y2UTVGanRSRG9jTFhIejVjRU5aMnZCYjFTT0NpSWhpYVlSbm1DLXJhUnlHYi0xbm1VanVzbWFqR19wYWhFMHNnaXNfdWVwZWJCYWxfQWJ1QVBzZlZ2SGtKVDdrZHEyWmxlVEs3S1hQUDFR?oc=5",
+  "source": "Horseed Media"
  },
  {
   "date": "2026-11-21",
   "domain": "diplomacy",
   "impact": 0,
-  "title": "Ciidamada Badda Turkiga oo sii wada ilaalinta maraakiibta sahanka shidaalka ee xeebaha Soomaaliya",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFB5cjJFTllUT0NRZnQ5NTE3LTdSZWRqSE1lV1I5aWRrd3M0NFozTEVBZnBIMXRCZExWeW1zQ1hSX3lWOElNajJXNDlMQTRKQlNRT0lnaWoxYVg1RW9lb2Y2UTVGanRSRG9jTFhIejVjRU5aMnZCYjFTT0NpSWhpYVlSbm1DLXJhUnlHYi0xbm1VanVzbWFqR19wYWhFMHNnaXNfdWVwZWJCYWxfQWJ1QVBzZlZ2SGtKVDdrZHEyWmxlVEs3S1hQUDFR?oc=5",
-  "source": "Horseed Media"
+  "title": "Turkiga oo lix markab oo dagaal usoo diray xeebaha Soomaaliya si ay u ilaaliyaan howlgalka shidaal-baarista",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11YnduNW5jdlVvcWp6MU45MnhsNE1Nd19EcmEzUTNYMmV0ZFFFNFJLT3N5MmZWazF5UGxDTUpnVllaeHdMeTloaVhOdjVYd2JZbVdVNnh5MTdheGUtQjVWZU1Wa1hMeW12S2VmMlUtTVA1QkE?oc=5",
+  "source": "Hiiraan Online"
  },
  {
   "date": "2026-11-20",
@@ -1225,19 +1241,19 @@
  },
  {
   "date": "2026-11-20",
-  "domain": "security",
-  "impact": 2,
-  "title": "Turkish Air Force Completes 11,000-Kilometer Nonstop F-16 Rotation Between Mogadishu and Türkiye",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUMtdDdORHA2Z1I1Mk9FRWdYNUlkNGp0S1pVWmtSdzZObjEwdERaalB1c205SkRSNlA1djBaRGxpNjNLQkw1VkVlQ2I0VDNaRVBmTHhyaXZ6cTYzTHUtSmd5bXdVWTNrd1FtbGgtVGJUTEtQQ3JDV3NoTGgtdkRRVVRGS1dzV1lqbWVqRFNNREVjUG0wZHYtRFFYVDN4SDNuX1JMV0ZrcVR6Y09RTk1jaU42RzRBbWxTa01z?oc=5",
-  "source": "FTL Somalia"
- },
- {
-  "date": "2026-11-20",
   "domain": "economy",
   "impact": 0,
   "title": "Somalia Showcases Climate Priorities and Investment Opportunities at COP31 in Türkiye",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWUdMNWsxUk5DSEtjQTV4cGxIQll5b2I0emhnRHZrUlVOU2YwVFV3VzZjdGdqWDFEMEp5alVPc2VGbEJGcGxtcUQzTTJzZlJGYlY4c3hTSW41bFZKN3REZVZfU2FrTmRnM3RoNmw2SlBFbzE0MTZlN25ZU0lFMnhYZ2RNN0VmNUwzbjFIalZxaU9nYWhYUG9ENGpMRGs5aGUtcnNwRVM3c1dwRzRrQklDNGRB?oc=5",
   "source": "Shabelle Media Network"
+ },
+ {
+  "date": "2026-11-20",
+  "domain": "security",
+  "impact": 2,
+  "title": "Turkish Air Force Completes 11,000-Kilometer Nonstop F-16 Rotation Between Mogadishu and Türkiye",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUMtdDdORHA2Z1I1Mk9FRWdYNUlkNGp0S1pVWmtSdzZObjEwdERaalB1c205SkRSNlA1djBaRGxpNjNLQkw1VkVlQ2I0VDNaRVBmTHhyaXZ6cTYzTHUtSmd5bXdVWTNrd1FtbGgtVGJUTEtQQ3JDV3NoTGgtdkRRVVRGS1dzV1lqbWVqRFNNREVjUG0wZHYtRFFYVDN4SDNuX1JMV0ZrcVR6Y09RTk1jaU42RzRBbWxTa01z?oc=5",
+  "source": "FTL Somalia"
  },
  {
   "date": "2026-11-20",
@@ -1254,6 +1270,14 @@
   "title": "Turkish F-16 fighter jets complete 11,000-kilometer rotation between Somalia and Türkiye",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVjFSOWtuSjIxTlpMTXVIOExGWFpQTE43elU1MFI4T2J0T0lFWHJrc3NuODVKRzVVZVVNYTRwOE5KUnI4aWdnUFFILXVaRUhndjFxR2dkc08xQ2c2NGtvbVZ4SkE1UkQ3Zm53Y21wUE1mUVFPc01ocUJIWHFVWlEwMVcwc2xqWUlNYVJQMWRISjg1SzdQbnAwNXdJSzZtZ0xFNEgyT3g5OFJONmU5NHBuRVhTSk1SNEE4aXQ2ZmpLS2pnVE9PZGNMakg5X1RJVldpR2FUbnBn?oc=5",
   "source": "Hiiraan Online"
+ },
+ {
+  "date": "2026-11-19",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Somali'deki Türk savaş gemileri dönüşe geçiyor",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fLXlwV3FPNXU1OUFta0s4M2lFbXdrZlE4MHI4ZVA2MVVmZHQtMWZtdjdEYVB4YmdCdnBNR1pyNXNSV1o4a1VvcWxyallnWTZpSVpGRmlTNnZES0pOWmRYWjhnVWhQVkRIZW9wQjF2elpPaGh2Zk9tRGZ3bw?oc=5",
+  "source": "Tabya Dijital"
  },
  {
   "date": "2026-11-19",
@@ -1297,6 +1321,14 @@
  },
  {
   "date": "2026-11-18",
+  "domain": "security",
+  "impact": 2,
+  "title": "#Daily_Brief: #Türkiye completes rotation of six F-16 fighter jets deployed in #Somalia",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBleGdiT2RZa1dZbEJnX2hsTmZlVXZUQi0xVmFDQ3dMeWN3cm9FTXBKbjhKY3h6SFFESFFYcUhSTTBFeGZGdThteEdQX19ZS1RFNmc?oc=5",
+  "source": "Addis Standard"
+ },
+ {
+  "date": "2026-11-18",
   "domain": "diplomacy",
   "impact": -2,
   "title": "UAE joins Israel at centre of Somalia’s escalating dispute with breakaway African territory as China, Saudi Arabia and Türkiye resist recognition",
@@ -1310,14 +1342,6 @@
   "title": "After condemning Israel's Somaliland embassy plans, Turkey warns US over continued Israeli occupation of parts of Lebanon and Syria",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUw1Nm1SMjdlRlFLSXBDOHYyZ1RSUVJqYWkwZ1BfdzlvbkctVjljSGtFUVpYMUJjTE1MdTFGOUpPXzhDVkZnYmdRX2hHN2hRTzhMTjUzR0tvS09kZlA4Z1RKbWx4MWpDNEdQXy0xQVhPc3J6ZWhDWVQxbUdxVFBxRmkwYVI1OXdiTWFpamNCcndNRDMxeDZvT2tNWmJMajJ3UFlMRDU5bV9JanRIaGJZelp4YkdSTlg2ZzNYUnNXNG9HdXZqUmMyT241UmI0eTVUYi1Z?oc=5",
   "source": "Business Insider Africa"
- },
- {
-  "date": "2026-11-18",
-  "domain": "security",
-  "impact": 2,
-  "title": "#Daily_Brief: #Türkiye completes rotation of six F-16 fighter jets deployed in #Somalia",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBleGdiT2RZa1dZbEJnX2hsTmZlVXZUQi0xVmFDQ3dMeWN3cm9FTXBKbjhKY3h6SFFESFFYcUhSTTBFeGZGdThteEdQX19ZS1RFNmc?oc=5",
-  "source": "Addis Standard"
  },
  {
   "date": "2026-11-18",
@@ -1402,33 +1426,9 @@
  {
   "date": "2026-11-14",
   "domain": "diplomacy",
-  "impact": 1,
-  "title": "Turkish president calls for Somali unity, political talks during meeting with Mohamud",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU1JlbEhZVm9qS2dxRktBV0ljb0NwSUdROEhoU3F3SnNVYnJscFEyZTdVbi01Z05VaEJIS0ZpNW5LMU5UQXNlaTlVUTdMODJNcDFVZTBIZmx3cEtJSVpvZjZJOXVoMEhUNTNfRUxyQkhkUThsakFwVHRKQXlCSVlzYnVoZ2ZScWVKTUVHUTdhTXZCdUxFSmc5em0xWVcwdXRBOHFCbkJCWW8ydXU3WEZGTFZxb2FWSEd2QnNGRWZtaTNiR2YzcGZfenQwYnNKVG04OXBRNUtn?oc=5",
-  "source": "Hiiraan Online"
- },
- {
-  "date": "2026-11-14",
-  "domain": "diplomacy",
-  "impact": 1,
-  "title": "Somalia, Türkiye agree to strengthen disaster management cooperation",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORG9oRmZEbnY2OGlXZm5MeUVreG9lekFlb0duRVZFQkpXU0xqdk1rS2tHTGJYaGQwYjVyMWYwbjlzNWhnVVdBbGNONlZhVkd5azM0TlZSNHdsM3pYd3JMdDM0ZWVRWlJsTkRoR2RmbXNWMkZSWTA4UmkwR1VBd3p0SGVUU3FFY0ZOaGJFOFZIMEljWVphRjBvTTFR?oc=5",
-  "source": "Shabelle Media Network"
- },
- {
-  "date": "2026-11-14",
-  "domain": "diplomacy",
   "impact": 2,
   "title": "Somalia and Türkiye Sign Social Services Agreement on the Sidelines of COP31",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRlJHTkdMZ1dXd0k5VXRYamJ2a3ZhNklBUXRRMzBpZWVEbGJhSkJ5eTY4YW5sS0xXSWNpdnVSZ1h1bGNULU1PdXQxTUtPeWd0QS12dkJXY0ZmRzVnOVJEVWRmV2JCTmxUXzZ4a1FNYlRybUpBOV9ZajFrREFxS2NxS2poR2U4Y3Q0OWdxMVVFeERCSThUa3I4WGtFcnVPT1BBT1E?oc=5",
-  "source": "FTL Somalia"
- },
- {
-  "date": "2026-11-14",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "A Week of Denials: Uganda and Türkiye Push Back Against False Somalia Security Claims",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDNWYV95bmRtcmFkclNSZWhpdDNRSE9XQkJVZ2ItRVhSTjlETE9NT3hmUjROVUt0WWlIMEZLUTBNSjhubjBYcndEcXRPdDNpdEljeVNWSE1ObWItMTJJZVBMSTRaTFV5Y1NhVHBCTEQtejA2b29JbHhiR3lmMV9WOTAya0RqSEF1bzNtQzlXOTF4R0V6eHo2OXVURzF5T29kZmdsdFM0WjhVN2hkRW1IeEhn?oc=5",
   "source": "FTL Somalia"
  },
  {
@@ -1584,6 +1584,14 @@
   "source": "İletişim Başkanlığı"
  },
  {
+  "date": "2026-11-12",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Somalia asks for Sh1 . 44 trillion climate financing at COP31 in Turkey",
+  "url": "https://kenya-today.com/report-somalia-asks-for-sh144-trillion-climate-financing-at-cop31-in-turkey-25770/",
+  "source": "kenya-today.com"
+ },
+ {
   "date": "2026-11-11",
   "domain": "security",
   "impact": 1,
@@ -1608,12 +1616,12 @@
   "source": "Bianet"
  },
  {
-  "date": "2026-11-10",
-  "domain": "security",
+  "date": "2026-11-11",
+  "domain": "diplomacy",
   "impact": 0,
-  "title": "Türkiye ve Somali arasında güvenlik görüşmesi: Askeri işbirliği ele alındı",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVG9Zck5LM3hRYkZtRWUzeGhxTkh1WS1DWFlsQWtEYWhUU0J5NzZRUXBEeURhNG12RkhMYkgtUFEwOXJhQjVaMlBoLTRzSE5fSlF3WHNFbGRlMkd1YVZHd1U2WWE5STFpTURCNkZ0bEthYVNNLXpCQWtYYXJ5d19ja2txWGhOMTZQV0NpbVc2NlhKZVd6YUdTQlRSRm5aalMwUHZGbGE0VQ?oc=5",
-  "source": "24 Saat Gazetesi"
+  "title": "🌍 DÜNYANIN DÖRT BİR YANINDAN GELDİLER, COP31 İÇİN TÜRKİYE'DE BULUŞTULAR! Somali’den Brezilya’ya, Endonezya’nın Batı Papua bölgesinden Nijerya’ya, Irak’tan Guam’a ve Gambiya’ya… Dünyanın farklı coğrafyalarından gelen katılımcılar, CO",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKMDVJNHNxUmtYZnY5SVBRVUFlblhub3g1RHNCNmhpQ2JqVlZnX0FxMlZESXo3UVFnTFZKUVdBQjlKVjVHRjZKU0pzQUNXVDRJcHk4dHB3?oc=5",
+  "source": "Instagram"
  },
  {
   "date": "2026-11-10",
@@ -1691,17 +1699,17 @@
   "date": "2026-11-04",
   "domain": "diplomacy",
   "impact": 0,
-  "title": "Somali basını: Türkiye'nin hava saldırılarında siviller ölüyor",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHdOcGg0Q19nRmZ1TzR6b0NhZU9Wa2xMUnMzLUJFVlhzTWRiMEY4ZzYtdExqVno0LWloSzNSN0hHV1N4d0U2dzlwaTVINWRidHNWamFEMG9iUXJ2U0hmRU5Yb0dXV3p0QWRldXRGY2MwdGs1X1Myem1UZndrLTRiQmpXUVE1cjBfMWk3bEUwVkxFVW5aeHBqRGVBNzTSAawBQVVfeXFMTXp4WkVuRXZzTU1FMzRmek9pbXlQZGd1TW1PaFJDbThrQ2dSM0U5U1ItZ3JrMjdjSHJvc3Nza1FCYU9FelNHVmJmSTRlY1BfU1BiQmhzM2pNZmhNdVhYTS1YbDFCN1JaWlZ5eW91c3lGTjFES1lPQUxGUVlGTWhzOUhnbmc4dDhOcHlBS0RnS0dCSzU2VmxKcWxYMS1jRFAxTThyeFhaNFpsd1U5Xw?oc=5",
-  "source": "Mepa News"
+  "title": "Somali'de ABD'nin Çekildiği Üsse Türkiye Konuşlanıyor",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVV6Qk9YVlFIQXpUYWxudGRoRnpmMkhwb3ZQSFVub0J5WXRIQUgyaWV5c3ZrV3QtTFhnYmJXblozVHMzOUZtTWhqS2ZnUHdlT1FUUjItejNaeFBvQ0ZHdDFNMXpoVjV6V3J6MlVUTDdpbktvajJfV2FmYnNDSURwYS04dG9Bb3hsVGNTSWdTWWVwN0xwSEZjUnBMTQ?oc=5",
+  "source": "Stratejik Düşünce Enstitüsü"
  },
  {
   "date": "2026-11-04",
   "domain": "diplomacy",
   "impact": 0,
-  "title": "Somali'de ABD'nin Çekildiği Üsse Türkiye Konuşlanıyor",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVV6Qk9YVlFIQXpUYWxudGRoRnpmMkhwb3ZQSFVub0J5WXRIQUgyaWV5c3ZrV3QtTFhnYmJXblozVHMzOUZtTWhqS2ZnUHdlT1FUUjItejNaeFBvQ0ZHdDFNMXpoVjV6V3J6MlVUTDdpbktvajJfV2FmYnNDSURwYS04dG9Bb3hsVGNTSWdTWWVwN0xwSEZjUnBMTQ?oc=5",
-  "source": "Stratejik Düşünce Enstitüsü"
+  "title": "Somali basını: Türkiye'nin hava saldırılarında siviller ölüyor",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHdOcGg0Q19nRmZ1TzR6b0NhZU9Wa2xMUnMzLUJFVlhzTWRiMEY4ZzYtdExqVno0LWloSzNSN0hHV1N4d0U2dzlwaTVINWRidHNWamFEMG9iUXJ2U0hmRU5Yb0dXV3p0QWRldXRGY2MwdGs1X1Myem1UZndrLTRiQmpXUVE1cjBfMWk3bEUwVkxFVW5aeHBqRGVBNzTSAawBQVVfeXFMTXp4WkVuRXZzTU1FMzRmek9pbXlQZGd1TW1PaFJDbThrQ2dSM0U5U1ItZ3JrMjdjSHJvc3Nza1FCYU9FelNHVmJmSTRlY1BfU1BiQmhzM2pNZmhNdVhYTS1YbDFCN1JaWlZ5eW91c3lGTjFES1lPQUxGUVlGTWhzOUhnbmc4dDhOcHlBS0RnS0dCSzU2VmxKcWxYMS1jRFAxTThyeFhaNFpsd1U5Xw?oc=5",
+  "source": "Mepa News"
  },
  {
   "date": "2026-11-04",
@@ -1803,17 +1811,17 @@
   "date": "2026-10-30",
   "domain": "diplomacy",
   "impact": 0,
-  "title": "Turkiga oo markab cilmi-baaris u soo diraya xeebaha Soomaaliya si loo horumariyo Dhaqaalaha Buluugga",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nQngtMVRjbUxDc01NSmkxVnN1b1ljLWd0dzk0YmFBMTlpYVdiem9nTTNNSEJSR0FYd3pjVEtteUVWS25ubUhrZzVOS2NJV0xkczczSzJsVU5ua3NBRlR4RndvTQ?oc=5",
-  "source": "TRT Afrika"
+  "title": "Qodista shidaalka Turkiga oo dib u dhacday: Ma Villa Somalia ayaa rajada shidaalka ku qarinaysa muranka muddo-xileedka?",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTHhJN1h6MFcwbXpKNHQtUUdHQ0lNZFFzUFVrZnlrT1RHZ1hlTUNjYWlYRm1RVE5oMXR4THFuZ09UcGJVYVZUQTBhMG5QUXpHX0lUT3NhcGNUTzVOeWlxSEFqVnFDT2lraGhyRURMZEpyOE1JQU1HWjhTNTJwRlNmOVprYjloS2Nla1c3YzFVLS0yMjMxZTZvSmZUdmZ5ZHlhT3RBaU9PTUM0SS1Lc3JUUkF0cTNncWMwYmJqRE5nV2VJbzdJeFVHX1BmM1hNamxRT0VkcGVBU0tlczZYS09rcTZvb0JVZmtRbmpkckZ5ZGZ4Vjhs?oc=5",
+  "source": "Garowe Online"
  },
  {
   "date": "2026-10-30",
   "domain": "diplomacy",
   "impact": 0,
-  "title": "Qodista shidaalka Turkiga oo dib u dhacday: Ma Villa Somalia ayaa rajada shidaalka ku qarinaysa muranka muddo-xileedka?",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTHhJN1h6MFcwbXpKNHQtUUdHQ0lNZFFzUFVrZnlrT1RHZ1hlTUNjYWlYRm1RVE5oMXR4THFuZ09UcGJVYVZUQTBhMG5QUXpHX0lUT3NhcGNUTzVOeWlxSEFqVnFDT2lraGhyRURMZEpyOE1JQU1HWjhTNTJwRlNmOVprYjloS2Nla1c3YzFVLS0yMjMxZTZvSmZUdmZ5ZHlhT3RBaU9PTUM0SS1Lc3JUUkF0cTNncWMwYmJqRE5nV2VJbzdJeFVHX1BmM1hNamxRT0VkcGVBU0tlczZYS09rcTZvb0JVZmtRbmpkckZ5ZGZ4Vjhs?oc=5",
-  "source": "Garowe Online"
+  "title": "Turkiga oo markab cilmi-baaris u soo diraya xeebaha Soomaaliya si loo horumariyo Dhaqaalaha Buluugga",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nQngtMVRjbUxDc01NSmkxVnN1b1ljLWd0dzk0YmFBMTlpYVdiem9nTTNNSEJSR0FYd3pjVEtteUVWS25ubUhrZzVOS2NJV0xkczczSzJsVU5ua3NBRlR4RndvTQ?oc=5",
+  "source": "TRT Afrika"
  },
  {
   "date": "2026-10-29",
@@ -1984,12 +1992,36 @@
   "source": "Hürseda Haber"
  },
  {
+  "date": "2026-10-20",
+  "domain": "security",
+  "impact": 1,
+  "title": "Türkiye Risks Losing Somali Public Support as Military Partnership Becomes Entangled in Political Conflict",
+  "url": "https://wardheernews.com/turkiye-risks-losing-somali-public-support-as-military-partnership-becomes-entangled-in-political-conflict/",
+  "source": "wardheernews.com"
+ },
+ {
   "date": "2026-10-19",
   "domain": "energy",
   "impact": 0,
   "title": "Somali’de Çağrı Bey mesaisi! Cumhurbaşkanı Hasan Şeyh Mahmud Türk sondaj gemisini ziyaret etti",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQzdIRy1acEFRc3BxRWtQTDZNdTBiWW8xRy15WGd5dDB1dlZkZlpZaWRzT0RyWk81THFlbnAxc01JZ0ZEQWhmSjNwdFR4NDNLZFFlcFNfLWx3UFRkSVZTSC1TVXRLWWw4NFRvbVI1SzlzU1k0ZFpjMnNjRkI3aC1oWlVWVGg0SlRkOFFjR3pRQk9GQUtuZ3VwQnlDXy1YdkhuNGI5OE1SaXg0NFNoS3c?oc=5",
   "source": "Takvim"
+ },
+ {
+  "date": "2026-10-19",
+  "domain": "diplomacy",
+  "impact": 0,
+  "title": "Türk Kızılaydan Somalideki 300 böbrek hastasına 150 bin dolarlık destek",
+  "url": "https://www.haberler.com/guncel/turk-kizilay-dan-somali-deki-300-bobrek-hastasina-20345799-haberi/",
+  "source": "haberler.com"
+ },
+ {
+  "date": "2026-10-19",
+  "domain": "economy",
+  "impact": 1,
+  "title": "Somalia , Türkiye Discuss Cooperation On Fisheries and Blue Economy",
+  "url": "https://allafrica.com/stories/202610190347.html",
+  "source": "allafrica.com"
  },
  {
   "date": "2026-10-17",
@@ -2033,6 +2065,14 @@
  },
  {
   "date": "2026-10-09",
+  "domain": "energy",
+  "impact": 1,
+  "title": "Turkish Navy Ships Train Somali Forces as Drilling Protection Mission Continues",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdFR2RmhvQXQ5WllTdmdZMHNSVXBIUnFFTll6QWpmakcyM0NJRWR5NGFYd3YzTkpEcXp6Z2VUTGlwQkRfRkpFTm0zVVFnRDNnS3pnRGktOUN4NUJTRjQ5UXUwZ3l2OGZmbHlONF9Ka1RFdUJMcm1JSGtNaGd2WDZqUG9oMHhqNjhod1RibGs2eVFLSEswT0N6ak14clVGOTBXejRRSHJ3?oc=5",
+  "source": "FTL Somalia"
+ },
+ {
+  "date": "2026-10-09",
   "domain": "economy",
   "impact": 0,
   "title": "Somaliland, Türkiye'ye karşı İsrail'den yardım istedi",
@@ -2067,14 +2107,6 @@
   "date": "2026-10-07",
   "domain": "diplomacy",
   "impact": 0,
-  "title": "Somaliland’dan İsrail’e Türkiye çağrısı: “Bizi Ankara’ya karşı destekleyin”",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQajhjeTB0UWlUWk9fY1lrQmJkV3R6RkFLSWt3WEVqN3BmaTItLW5PV3Q0TTQta3d5WVhSb1FYSllWVEVLR05vWmZHRURZWnBTY0Jab3F6N3JBV3lQSFB1MmpHMHZyczBZQ2J3Zm9PNHZtQmZKTlVubDRFSHFDUGpqOWEzenQtTmpEWlh0b08yRWlaTm5VZkIzSFFqc09tRUpiMVZ4NVE1QVF4RzNoRy1MRGQzMHk0c1U?oc=5",
-  "source": "Cumhuriyet"
- },
- {
-  "date": "2026-10-07",
-  "domain": "diplomacy",
-  "impact": 0,
   "title": "Madaxweyne Xasan Sheekh oo beeniyay in Turkiga uu Soomaaliya ku leeyahay saldhig ciidan",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xQ0NzX3o1OTN5Ni1BYkQxMEttVnJiRXVVNTRMR0UzSkFsR1RoNW9jQkNIc1ZNRXN2YkVFZ3k4Tmw5NEJqRUJ4a2hLY0RTS0pGS1RrVHViTUZPR0E4M1RweHNOd1ZiR2MxYlNUeFBNVkNUX0U?oc=5",
   "source": "Hiiraan Online"
@@ -2094,14 +2126,6 @@
   "title": "Somaliland seeks Israeli military support as Turkey expands role in Somalia",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoa1E0TWpzc21GSlY0WnFIUHJDY1UwMGZnOHNtS0dlWk10VzNHTU1LOTFnTG93ZTgzckkxWHpibUFrTE1EWDdpdVpMRGNhSDhYSG84TUNTc0Z5UmhweFI0?oc=5",
   "source": "The Jerusalem Post"
- },
- {
-  "date": "2026-10-06",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "Will Turkey Double Down on Somalia as Mogadishu’s African Partners Depart?",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXhRMmoyOEFjQ3NBT2J4NzludnRUZ2NEeU1BbFJwTkI1eDVvZkxyVktjZGJVeGhEX2VZbmkwa1N4N3JhZXVXZXVtWVBqZVcyWHRBcHJzazhaWUp2RXBCblMyVkt4RWNUaXZUUGFHM01tS0VKWFRKSjVPVHdFSndkNTRMTUtKZVk5YkxVQ01UTVN1ZXNNTTVZc0c3bjdpR1RyWWpyQk8tT3psN05ub2c?oc=5",
-  "source": "Middle East Forum"
  },
  {
   "date": "2026-10-03",
@@ -2202,10 +2226,10 @@
  {
   "date": "2026-09-21",
   "domain": "security",
-  "impact": 1,
-  "title": "Somalia, Türkiye Review Defence Cooperation and Training of National Army",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVM4V0F2WmNrS0ZPcGVOQVpPb1l6NUJuS2gxVFI0TW81MG5UWWJuTEhUV3ZBZWNiZkFsaE1yUHJDQzJHUU50dV81ZVZBTnpMMHQ5SFo5N0VaV20yTXo0c1p2LXNhZ2ZvLXlaMVpKV2VSTzRIYkdOd05Vc2JUWjB0ZURjbmswYzRrVWhBZWZycGNoTkJQTUFHUGszTGM?oc=5",
-  "source": "FTL Somalia"
+  "impact": 0,
+  "title": "Somali Savunma Bakanı Fiqi, desteklerinden dolayı Türkiye'ye teşekkür etti",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0lycy12SlIxS0lySk5uaThtb0lkREtKT1pJd25taGZVdFBUblEwdnlrdW1PaHA3RVZCYi1WcExmUEVIX3FkaEN6aDR2ZnctZnhBV3pHV2xhTmRWVE9MeXFaZXp5UEI2R0dlb2o2TFFEX0J0LXZmOFRmUG9lY3RxTThQZnhPX2JXRmhlYzlMdjFRMk5PWkxiR0Rpd2N2UzduX0RGMTZyV3gyVlpQLWRhRg?oc=5",
+  "source": "Anadolu Ajansı"
  },
  {
   "date": "2026-09-21",
@@ -2214,21 +2238,5 @@
   "title": "Somali'den Türkiye'nin 'önemli rolüne' teşekkür",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEJ2ZS1WdWxYVHVLZnN6YjZWUVZIZ05mcUgzWXpZYWJrX2VWcWMtc0Z1cEdSQ29OY0ZINFh6TGlSSWZXcVFRSmNFRG52YWR6QndzdWwyMGhlSmlYT3FhR0RLSmhXbW9yMEZSTWtLUW5wMGxDNEpaeDAyT1UxRlhZQ21GYmlSTXgxdDRWUHdSWQ?oc=5",
   "source": "Hürriyet"
- },
- {
-  "date": "2026-09-19",
-  "domain": "security",
-  "impact": 0,
-  "title": "Somalili Gorgor askerleri Türkiye’de eğitim görüyor",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2ZodlBDRlRYYlctYzR6Vlh1eEIwVEtfUHBLZnU1TnZOWFRyYUY1MmNqUnFwZXZWZmlSNzVhal9Fc1RMMVVRS2g1MW1jNkJkMUJ1WDAyWXM0MG10b1lfWUtnUlRlSTU0NDg0dTBKazIzSnNnX09GRDBtdDllQ1JDOUNnYWhndVRXNnJHWXVpa0tSRXlDMXpuZ3UxUi1UcXlvemZTYS0xaldHVk9SZEVuXzNxWVR1bWp5Z2xndHF3SGJnVDUwV2c?oc=5",
-  "source": "Rudaw"
- },
- {
-  "date": "2026-09-19",
-  "domain": "diplomacy",
-  "impact": 0,
-  "title": "Turkiga oo beeniyay in Soomaaliya xayiraad fiiso saartay muwaadiniinteeda dalkaasi.",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzhydWhkSndPSDNBV2xVblMzeUdlcmNvR2VCYzBmUEJQdEp4ZjVTY1dxSXRMRDFVX2kxTFphYkt1V0I5WGxDYnFxUDBDSTNCcmpwanJFLVU4WjRuWm55ZEdSZUhpNUVTR0hFNnVLQ0d5ZGMyOEJLYVNZNHpfUW5hYjdzOFpQWmF5SnR4Tm5QMUxXOTB2UlROZHk5XzlDNU00RUV3bEhpaC1keTA5V09Ka0NHYUY2QQ?oc=5",
-  "source": "Horseed Media"
  }
 ]
